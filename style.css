@@ -1,0 +1,52 @@
+.card{
+    background-color: #F0E8C2;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+
+}
+
+body{
+padding: 50px 100px;
+background-image: url(./main-image.png);
+font-family: 'Alice', serif;
+}
+
+h1{
+    color: #291B1A;
+    font-size: 40px;
+    font-weight: regular;
+    line-height: 140%;
+
+}
+
+h2{
+    color: #291B1A;
+    font-size: 24px;
+    font-weight: regular;
+    line-height: 150%;
+}
+p{
+    color: #573A37;
+    font-size: 16px;
+    font-weight: regular;
+    line-height: 150%;
+}
+ul{
+    color: #573A37;
+    font-size: 16px;
+    font-weight: regular;
+    line-height: 150%;
+}
+
+footer{
+    text-align: center;
+    color: #F0E8C2;
+}
+
